@@ -1,4 +1,4 @@
-_:
+{ pkgs, ... }:
 
 {
   wayland.windowManager.hyprland = {
@@ -10,5 +10,8 @@ _:
     extraConfig = ''
       require("main")
     '';
+    plugins = [
+      pkgs.hyprlandPlugins.hypr-dynamic-cursors
+    ];
   };
 }
