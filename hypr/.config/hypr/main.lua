@@ -3,6 +3,7 @@ require("windowrules")
 require("animations")
 require("config")
 require("binds")
+require("plugins")
 require("dms-theme-sync")
 
 -- Dank Material Shell
@@ -16,4 +17,5 @@ require("dms.windowrules")
 
 hl.on("hyprland.start", function()
 	hl.exec_cmd("dbus-update-activation-environment --systemd --all")
+	hl.exec_cmd("hyprpm reload")
 end)
