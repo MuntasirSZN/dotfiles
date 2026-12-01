@@ -10,6 +10,7 @@
   options.custom.packages.system = lib.mkOption {
     type = lib.types.listOf lib.types.package;
     default = with pkgs; [
+      pulseaudioFull
       nix-your-shell
       nur.repos.ilya-fedin.qt6ct
       ffmpeg-full
@@ -46,7 +47,6 @@
       alsa-utils
       libjack2
       libpulseaudio
-      pipewire
       libGL
       libx11
       libxcursor

@@ -7,8 +7,9 @@ return {
         enabled = true,
         auto_trigger = true,
         hide_during_completion = true,
+        trigger_on_accept = false,
         keymap = {
-          accept = "<Tab>",
+          accept = false,
           next = "<M-]>",
           prev = "<M-[>",
         },

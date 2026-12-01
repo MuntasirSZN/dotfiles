@@ -34,7 +34,7 @@
             "enabled": true
         },
         "MessagePopoverAPI": {
-            "enabled": false
+            "enabled": true
         },
         "MessageUpdaterAPI": {
             "enabled": true
@@ -259,7 +259,8 @@
             "ignoreGuilds": "",
             "logEdits": true,
             "logDeletes": true,
-            "inlineEdits": true
+            "inlineEdits": true,
+            "logDeletedAttachments": true
         },
         "MoreCommands": {
             "enabled": false
@@ -480,7 +481,8 @@
                     "find": "",
                     "replace": "",
                     "onlyIfIncludes": "",
-                    "id": "c4fb376b-83c6-473f-bcab-44b0f5a7155c"
+                    "id": "c4fb376b-83c6-473f-bcab-44b0f5a7155c",
+                    "name": ""
                 }
             ],
             "regexRules": [
@@ -488,7 +490,8 @@
                     "find": "",
                     "replace": "",
                     "onlyIfIncludes": "",
-                    "id": "6ebcc4ae-01ad-4306-a31c-8c6a80651ac6"
+                    "id": "6ebcc4ae-01ad-4306-a31c-8c6a80651ac6",
+                    "name": ""
                 }
             ]
         },
@@ -647,9 +650,6 @@
         "BadgeAPI": {
             "enabled": true
         },
-        "ExpressionCloner": {
-            "enabled": false
-        },
         "DisableDeepLinks": {
             "enabled": true
         },
@@ -679,6 +679,27 @@
         },
         "MusicRichPresence": {
             "enabled": false
+        },
+        "ExpressionManager": {
+            "enabled": false
+        },
+        "AddAttachments": {
+            "enabled": false
+        },
+        "BetterSearch": {
+            "enabled": false
+        },
+        "DirectFileDownload": {
+            "enabled": false
+        },
+        "GifProviderSwitcher": {
+            "enabled": false
+        },
+        "JumpToTop": {
+            "enabled": false
+        },
+        "MutedServersActivityBadge": {
+            "enabled": false
         }
     },
     "notifications": {
@@ -691,12 +712,13 @@
         "authenticated": true,
         "url": "https://api.vencord.dev/",
         "settingsSync": true,
-        "settingsSyncVersion": 1785862295904
+        "settingsSyncVersion": 1795934495632
     },
     "eagerPatches": false,
     "uiElements": {
         "chatBarButtons": {},
         "messagePopoverButtons": {}
     },
-    "windowsMaterial": "none"
+    "windowsMaterial": "none",
+    "nativeTitleBar": false
 }

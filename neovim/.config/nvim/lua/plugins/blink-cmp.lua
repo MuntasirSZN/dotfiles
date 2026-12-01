@@ -142,14 +142,27 @@ return {
       preset = "super-tab",
       ["<Tab>"] = {
         function(cmp)
-          if cmp.snippet_active() then
-            return cmp.accept()
-          else
+          if cmp.is_visible() then
             return cmp.select_and_accept()
           end
+          if cmp.snippet_active() then
+            return cmp.accept()
+          end
+          return false
         end,
         function()
           return require("sidekick").nes_jump_or_apply()
+        end,
+        function()
+          local client = require("copilot.client")
+          local suggestion = require("copilot.suggestion")
+
+          if client.buf_is_attached(0) and not vim.b.copilot_suggestion_hidden and suggestion.is_visible() then
+            suggestion.accept()
+            return true
+          end
+
+          return false
         end,
         "snippet_forward",
         "fallback",
