@@ -37,3 +37,12 @@ end)
 hl.bind("SUPER + KP_SUBTRACT", function()
 	zoom(-0.5)
 end)
+
+hl.bind(
+	"ALT + L",
+	hl.dsp.send_shortcut({
+		mods = "ALT",
+		key = "L",
+		window = "class:zen-beta",
+	})
+)

@@ -30,11 +30,11 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1796064107,
-        "narHash": "sha256-e/yVbkgxLRHw1MFIy5ZyM1JrE1QJ+R5wyHuopJxQSWg=",
+        "lastModified": 1796145011,
+        "narHash": "sha256-VOhXulcar/WGSq+ROTTjgsia7+C5GvlBasA9m74r9a0=",
         "owner": "chaotic-cx",
         "repo": "nyx",
-        "rev": "5f1782fb20ddc50a6be97eccc32ae90932ac3385",
+        "rev": "5058dd5468a9ec6e1fb1803a48ed09db92ff4e64",
         "type": "github"
       },
       "original": {
@@ -212,11 +212,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795827905,
-        "narHash": "sha256-Udjs2j0EkvK+qGXKHRIQwXWRgzNBIl4oXSUktuOzbmQ=",
+        "lastModified": 1796066311,
+        "narHash": "sha256-eJpMNE/0ncEv/deNrr8wxhF4E/LZqHeDFDOkumUoR8c=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "5f5abf5eb8de62d954232f3797b5bf4505656b91",
+        "rev": "84b10ba48b25ae0e8a87867684e5f025f550db58",
         "type": "github"
       },
       "original": {
@@ -271,7 +271,7 @@
     "mybase_blocklist": {
       "flake": false,
       "locked": {
-        "narHash": "sha256-XhF6YVln/K3oNX9LNqLPMsap0Cp5F5+XAWCDnxw4XMU=",
+        "narHash": "sha256-DcE+1jJS809xRzDt1fFbm2x9E2IUKq+Xahwbt5Qp6Y0=",
         "type": "file",
         "url": "https://download.dnscrypt.info/blacklists/domains/mybase.txt"
       },
@@ -364,11 +364,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796126601,
-        "narHash": "sha256-+uN8wpWOSnre6XAoHP67nZCPSH5t3HkcFWOT4daZ9AQ=",
+        "lastModified": 1796186223,
+        "narHash": "sha256-Gfk7P1AhnPPm6EjfgyIPIuo3WKZcrmy/a0J+XgRV1wI=",
         "owner": "nix-community",
         "repo": "NUR",
-        "rev": "f443a046d343a99a489116d697a1dc29455c65dd",
+        "rev": "16fc157724fa61995004160f92fc200125ee08ab",
         "type": "github"
       },
       "original": {

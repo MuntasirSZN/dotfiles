@@ -1099,5 +1099,6 @@
   "updaterCheckOnStart": true,
   "updaterNotify": false,
   "displayShowDisconnected": true,
-  "displayProfileAutoSelect": true
+  "displayProfileAutoSelect": false,
+  "batteryChargeLimit": 99
 }
