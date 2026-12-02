@@ -146,6 +146,8 @@
         allowed_names.allowed_names_file = pkgs.writeText "allowed-names.txt" ''
           ip-api.com
           t.co
+          *.vntsm.com
+          *.pxtrkapp.com
         '';
 
         listen_addresses = [

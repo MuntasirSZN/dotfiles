@@ -223,3 +223,44 @@ hl.window_rule({
 	immediate = true,
 })
 hl.window_rule({ match = { class = "^(com\\.mojang\\.minecraft)$" }, immediate = true })
+
+-- track if the window has been resized [stable_id] -> bool
+-- this prevents manual resizes from being overwritten
+local zen_resize_map = {}
+
+-- OnWindowTitleChange event handler
+hl.on("window.title", function(w)
+	-- only handle little zen windows
+	if w == nil or w.initial_title ~= "Little Zen" then
+		return
+	end
+
+	-- only resize if the window has not been resized yet
+	local resized = zen_resize_map[w.stable_id] or false
+	if resized then
+		return
+	end
+
+	-- only resize if the active monitor can be found
+	local monitor = hl.get_active_monitor()
+	if monitor == nil then
+		return
+	end
+
+	-- resize the window
+	hl.dispatch(hl.dsp.window.resize({
+		x = (monitor.size.width * 0.75) / monitor.scale,
+		y = (monitor.size.height * 0.75) / monitor.scale,
+	}))
+
+	-- mark the window as resized
+	zen_resize_map[w.stable_id] = true
+end)
+
+-- OnWindowClose event handler
+hl.on("window.close", function(w)
+	-- remove closed window from the resize map
+	if w ~= nil and w.stable_id then
+		zen_resize_map[w.stable_id] = nil
+	end
+end)

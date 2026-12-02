@@ -36,7 +36,9 @@
           "transform": "Normal",
           "vrr": false,
           "disabled": false,
-          "hyprland": {}
+          "hyprland": {
+            "sdrEotf": "auto"
+          }
         }
       }
     },
