@@ -1,12 +1,12 @@
 {
   pkgs,
+  forkPkgs,
   ...
 }:
 
-{
-  home.packages = with pkgs; [
+let
+  packages = with pkgs; [
     materialgram
-    # app-manager
     qbittorrent
     stremio-linux-shell
     zulip
@@ -134,5 +134,11 @@
     rclone
     nixfmt
     hyprland-qt-support
+  ];
+in
+{
+  home.packages = [
+    forkPkgs.app-manager
+    packages
   ];
 }

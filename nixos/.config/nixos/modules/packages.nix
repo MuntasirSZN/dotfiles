@@ -58,7 +58,6 @@
       vim
       wget
       sbctl
-      stow
       nspr
       nss
       atk

@@ -44,6 +44,14 @@
       url = "https://download.dnscrypt.info/blacklists/domains/mybase.txt";
       flake = false;
     };
+    # NOTE: If hyprland gets updated, update this rev.
+    # temporary workaround until https://github.com/NixOS/nixpkgs/pull/581650 is merged.
+    hypr-dynamic-cursors.url = "github:VirtCode/hypr-dynamic-cursors?rev=2749c9d2c4377a3bb8d37bb3358c7f11fb77f2d2";
+    hjem = {
+      url = "github:feel-co/hjem";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+    mynixosfork.url = "github:MuntasirSZN/nixpkgs/new-appmanager";
   };
 
   nixConfig = {
@@ -66,19 +74,30 @@
       chaotic,
       disko,
       nur,
+      hjem,
+      mynixosfork,
       ...
     }@inputs:
+    let
+      system = "x86_64-linux";
+      forkPkgs = import mynixosfork {
+        inherit system;
+        config.allowUnfree = true;
+      };
+    in
     {
       nixosConfigurations = {
         nixos = nixpkgs.lib.nixosSystem {
-          system = "x86_64-linux";
+          inherit system;
           specialArgs = {
             inherit inputs;
           };
           modules = [
             nur.modules.nixos.default
             disko.nixosModules.disko
+            hjem.nixosModules.default
             ./disks.nix
+            ./hjem.nix
             ./hardware-configuration.nix
             ./configuration.nix
             chaotic.nixosModules.default
@@ -91,6 +110,7 @@
                 users.muntasir = import ./home.nix;
                 extraSpecialArgs = {
                   inherit inputs;
+                  inherit forkPkgs;
                 };
               };
             }
