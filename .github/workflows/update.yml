@@ -32,7 +32,7 @@ jobs:
         uses: DeterminateSystems/update-flake-lock@v29
         with:
           token: ${{ secrets.GH_TOKEN_FOR_UPDATES }}
-          path-to-flake-dir: nixos/.config/nixos/
+          path-to-flake-dir: .config/nixos/
           pr-title: "chore: update flake.lock"
           pr-labels: |
             dependencies

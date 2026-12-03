@@ -1,0 +1,15 @@
+# herdr runtime state + generated plugin checkouts; track source files individually.
+.config/herdr/*.log
+.config/herdr/*.sock
+.config/herdr/*.sock.agent
+.config/herdr/.plugins.lock
+.config/herdr/session.json
+.config/herdr/session-snapshots/
+.config/herdr/plugins/.locks/
+.config/herdr/plugins/github-installations/
+
+# dms generated plugin checkouts; track source files individually.
+.config/dms/plugins/
+
+# browser profiles are runtime data, not dotfiles.
+.zen/
