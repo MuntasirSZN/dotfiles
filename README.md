@@ -1,4 +1,6 @@
-<h1 align="center">My Dotfiles</h1>
+<h1 align="center">
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=👋+Welcome+To+My+Dotfiles!;&font=Poppins&center=true">
+</h1>
 
 <h4 align="center">
   <img src="https://img.shields.io/static/v1.svg?style=for-the-badge&label=License&message=MIT&logoColor=d9e0ee&colorA=363a4f&colorB=b7bdf8&logo=homepage&labelColor=1E1E2E" alt="License">
