@@ -12,7 +12,6 @@ let
     ".bash_profile" = dotfiles + "/.bash_profile";
     ".bashrc" = dotfiles + "/.bashrc";
     ".config/QtProject.conf" = dotfiles + "/.config/QtProject.conf";
-    ".config/Vencord" = dotfiles + "/.config/Vencord";
     ".config/atuin" = dotfiles + "/.config/atuin";
     ".config/autostart" = dotfiles + "/.config/autostart";
     ".config/baloofileinformationrc" = dotfiles + "/.config/baloofileinformationrc";

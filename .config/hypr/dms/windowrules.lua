@@ -1,4 +1,4 @@
--- DMS Window Rules — managed by Dux Shell
+-- DMS Window Rules — managed by Dux Modular Shell
 -- Do not edit manually; changes may be overwritten
 
 -- DMS-RULE: id=wr_1783865154503741417, name=zen-beta
@@ -6,9 +6,6 @@ hl.window_rule({ match = { class = "^zen-beta$" }, opacity = 0.85 })
 
 -- DMS-RULE: id=wr_1783865286482734489, name=com.danklinux.dms
 hl.window_rule({ match = { class = "^com.danklinux.dms$" }, opacity = 0.8 })
-
--- DMS-RULE: id=wr_1784381992967144968, name=discord
-hl.window_rule({ match = { class = "^discord$" }, opacity = 0.7 })
 
 -- DMS-RULE: id=wr_1784819019436443309, name=org.gnome.Evince
 hl.window_rule({ match = { class = "^org.gnome.Evince$" }, opacity = 0.79 })

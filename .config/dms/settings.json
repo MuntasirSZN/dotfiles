@@ -211,7 +211,7 @@
   "matugenTemplatePywalfox": false,
   "matugenTemplateZenBrowser": false,
   "matugenTemplateVesktop": false,
-  "matugenTemplateEquibop": false,
+  "matugenTemplateEquibop": true,
   "matugenTemplateGhostty": false,
   "matugenTemplateKitty": false,
   "matugenTemplateFoot": false,
@@ -1100,5 +1100,6 @@
   "updaterNotify": false,
   "displayShowDisconnected": true,
   "displayProfileAutoSelect": false,
-  "batteryChargeLimit": 99
+  "batteryChargeLimit": 99,
+  "matugenTemplateVencord": false
 }

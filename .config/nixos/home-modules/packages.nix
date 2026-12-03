@@ -113,9 +113,6 @@ let
     networkmanagerapplet
     adw-gtk3
     ddcutil
-    (discord.override {
-      withVencord = true;
-    })
     cachix
     nh
     kdePackages.kdeconnect-kde
