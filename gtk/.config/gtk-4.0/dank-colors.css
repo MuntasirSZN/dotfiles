@@ -8,32 +8,32 @@
 /* via thairanaru on GitHub: */
 
 /* Destructive colors are basically error colors */
-@define-color destructive_bg_color #fa746f;
-@define-color destructive_fg_color #490006;
-@define-color error_bg_color #fa746f;
-@define-color error_fg_color #490006;
-@define-color accent_color #a2cde2;
-@define-color accent_fg_color #174557;
-@define-color accent_bg_color #a2cde2;
+@define-color destructive_bg_color #f97386;
+@define-color destructive_fg_color #490013;
+@define-color error_bg_color #f97386;
+@define-color error_fg_color #490013;
+@define-color accent_color #d5bee9;
+@define-color accent_fg_color #4a395c;
+@define-color accent_bg_color #d5bee9;
 /* Bare surface is near black in dark schemes; containers keep Adwaita's view < window < sidebar order */
-@define-color window_bg_color #141a1e;
-@define-color window_fg_color #dee7ec;
-@define-color view_bg_color #0f1417;
-@define-color view_fg_color #dee7ec;
-@define-color headerbar_bg_color #141a1e;
-@define-color headerbar_fg_color #dee7ec;
-@define-color sidebar_bg_color #1a2124;
-@define-color sidebar_fg_color #dee7ec;
-@define-color secondary_sidebar_bg_color #141a1e;
-@define-color secondary_sidebar_fg_color #dee7ec;
-@define-color card_bg_color #1a2124;
-@define-color card_fg_color #dee7ec;
-@define-color overview_bg_color #1a2124;
-@define-color overview_fg_color #dee7ec;
-@define-color popover_bg_color #1a2124;
-@define-color popover_fg_color #dee7ec;
-@define-color dialog_bg_color #141a1e;
-@define-color dialog_fg_color #dee7ec;
+@define-color window_bg_color #1c181f;
+@define-color window_fg_color #ece2ee;
+@define-color view_bg_color #151218;
+@define-color view_fg_color #ece2ee;
+@define-color headerbar_bg_color #1c181f;
+@define-color headerbar_fg_color #ece2ee;
+@define-color sidebar_bg_color #221e25;
+@define-color sidebar_fg_color #ece2ee;
+@define-color secondary_sidebar_bg_color #1c181f;
+@define-color secondary_sidebar_fg_color #ece2ee;
+@define-color card_bg_color #221e25;
+@define-color card_fg_color #ece2ee;
+@define-color overview_bg_color #221e25;
+@define-color overview_fg_color #ece2ee;
+@define-color popover_bg_color #221e25;
+@define-color popover_fg_color #ece2ee;
+@define-color dialog_bg_color #1c181f;
+@define-color dialog_fg_color #ece2ee;
 
 /* Without these, windows flash white on unfocus */
 @define-color headerbar_backdrop_color @window_bg_color;
@@ -49,8 +49,8 @@
 .navigation-sidebar row:selected,
 .navigation-sidebar child:selected,
 .navigation-sidebar flowboxchild:selected {
-  background-color: #2a3e48;
-  color: #adc3ce;
+  background-color: #41374b;
+  color: #c8bad2;
 }
 
 /* END DMS OVERRIDE */

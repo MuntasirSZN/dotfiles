@@ -46,7 +46,10 @@
     };
     # NOTE: If hyprland gets updated, update this rev.
     # temporary workaround until https://github.com/NixOS/nixpkgs/pull/581650 is merged.
-    hypr-dynamic-cursors.url = "github:VirtCode/hypr-dynamic-cursors?rev=2749c9d2c4377a3bb8d37bb3358c7f11fb77f2d2";
+    hypr-dynamic-cursors = {
+      url = "github:VirtCode/hypr-dynamic-cursors?rev=2749c9d2c4377a3bb8d37bb3358c7f11fb77f2d2";
+      flake = false;
+    };
     hjem = {
       url = "github:feel-co/hjem";
       inputs.nixpkgs.follows = "nixpkgs";
