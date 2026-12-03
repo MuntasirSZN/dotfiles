@@ -139,6 +139,6 @@ in
 {
   home.packages = [
     forkPkgs.app-manager
-    packages
-  ];
+  ]
+  ++ packages;
 }
