@@ -81,18 +81,20 @@
     let
       system = "x86_64-linux";
       forkPkgs = import mynixosfork {
-        inherit system;
+        localSystem = system;
         config.allowUnfree = true;
       };
     in
     {
       nixosConfigurations = {
         nixos = nixpkgs.lib.nixosSystem {
-          inherit system;
           specialArgs = {
             inherit inputs;
           };
           modules = [
+            {
+              nixpkgs.hostPlatform = system;
+            }
             nur.modules.nixos.default
             disko.nixosModules.disko
             hjem.nixosModules.default
