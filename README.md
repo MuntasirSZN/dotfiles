@@ -10,7 +10,7 @@
   <img alt="Repo size" src="https://img.shields.io/github/languages/code-size/MuntasirSZN/dotfiles?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NDggNTEyIj48IS0tIUZvbnQgQXdlc29tZSBGcmVlIDYuNy4yIGJ5IEBmb250YXdlc29tZSAtIGh0dHBzOi8vZm9udGF3ZXNvbWUuY29tIExpY2Vuc2UgLSBodHRwczovL2ZvbnRhd2Vzb21lLmNvbS9saWNlbnNlL2ZyZWUgQ29weXJpZ2h0IDIwMjUgRm9udGljb25zLCBJbmMuLS0%2BPHBhdGggc3Ryb2tlPSIjQ0JBNkY3IiBmaWxsPSIjQ0JBNkY3IiBkPSJNOTYgMEM0MyAwIDAgNDMgMCA5NkwwIDQxNmMwIDUzIDQzIDk2IDk2IDk2bDI4OCAwIDMyIDBjMTcuNyAwIDMyLTE0LjMgMzItMzJzLTE0LjMtMzItMzItMzJsMC02NGMxNy43IDAgMzItMTQuMyAzMi0zMmwwLTMyMGMwLTE3LjctMTQuMy0zMi0zMi0zMkwzODQgMCA5NiAwem0wIDM4NGwyNTYgMCAwIDY0TDk2IDQ0OGMtMTcuNyAwLTMyLTE0LjMtMzItMzJzMTQuMy0zMiAzMi0zMnptMzItMjQwYzAtOC44IDcuMi0xNiAxNi0xNmwxOTIgMGM4LjggMCAxNiA3LjIgMTYgMTZzLTcuMiAxNi0xNiAxNmwtMTkyIDBjLTguOCAwLTE2LTcuMi0xNi0xNnptMTYgNDhsMTkyIDBjOC44IDAgMTYgNy4yIDE2IDE2cy03LjIgMTYtMTYgMTZsLTE5MiAwYy04LjggMC0xNi03LjItMTYtMTZzNy4yLTE2IDE2LTE2eiIvPjwvc3ZnPg%3D%3D&logoColor=CBA6F7&labelColor=1e1e2e&color=B4BEFE">
 </h4>
 
-Personal dotfiles managed with [Hjem](https://github.com/feel-co/hjem) on NixOS. No GNU Stow.
+Personal dotfiles managed with [Hjem](https://github.com/feel-co/hjem) on NixOS.
 
 ## Layout
 
@@ -38,7 +38,7 @@ curl -s https://raw.githubusercontent.com/MuntasirSZN/dotfiles/main/install.sh -
 ```
 
 > [!Note]
-> Check the script first before running it. Only NixOS is supported. If you have old `stow */` symlinks in `$HOME`, remove them first (e.g. `stow -D */` before pulling this layout), or set `hjem.clobberByDefault = true`, before rebuilding.
+> Check the script first before running it. Only NixOS is supported. If you have old symlinks in `$HOME`, remove them first, or set `hjem.clobberByDefault = true`, before rebuilding.
 
 ### Rebuild after changes
 
