@@ -3,9 +3,6 @@ if hl.plugin.dynamic_cursors then
 		plugin = {
 			dynamic_cursors = {
 				mode = "none",
-				shake = {
-					threshold = 3.0,
-				},
 			},
 		},
 	})
