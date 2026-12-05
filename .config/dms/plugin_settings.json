@@ -36,8 +36,8 @@
     "recordingDirectory": "~/Videos/Screencasts",
     "recordingBackend": "gpu-screen-recorder",
     "recordingQuality": "high",
-    "recordMic": true,
-    "recordSystemAudio": true,
+    "recordMic": false,
+    "recordSystemAudio": false,
     "doneAction": "both"
   },
   "screenCaptureToolbar": {

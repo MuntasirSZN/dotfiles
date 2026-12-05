@@ -1,7 +1,6 @@
 # All system services.
 {
   pkgs,
-  lib,
   inputs,
   ...
 }:

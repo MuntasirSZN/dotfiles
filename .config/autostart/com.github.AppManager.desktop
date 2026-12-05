@@ -1,7 +1,7 @@
 [Desktop Entry]
 Type=Application
 Name=AppManager Background Updater
-Exec=/nix/store/yb3q9pmq6b4hffjvsk7djkwqi4dsghai-app-manager-4.0.0-beta7/bin/.app-manager-wrapped --background-update
+Exec=/nix/store/yb3q9pmq6b4hffjvsk7djkwqi4dsghai-app-manager-4.0.0-beta7/bin/app-manager --background-update
 X-GNOME-Autostart-enabled=true
 X-GNOME-Autostart-Delay=15
 NoDisplay=true
