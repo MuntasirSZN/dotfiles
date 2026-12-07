@@ -73,12 +73,6 @@
     {
       self,
       nixpkgs,
-      home-manager,
-      lanzaboote,
-      chaotic,
-      disko,
-      nur,
-      hjem,
       mynixosfork,
       ...
     }@inputs:
@@ -99,16 +93,7 @@
             {
               nixpkgs.hostPlatform = system;
             }
-            nur.modules.nixos.default
-            disko.nixosModules.disko
-            hjem.nixosModules.default
-            ./disks.nix
-            ./hjem.nix
-            ./hardware-configuration.nix
             ./configuration.nix
-            chaotic.nixosModules.default
-            lanzaboote.nixosModules.lanzaboote
-            home-manager.nixosModules.home-manager
             {
               home-manager = {
                 useGlobalPkgs = true;

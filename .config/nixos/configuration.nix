@@ -6,11 +6,26 @@
   imports =
     let
       # Hardware configuration (disks, filesystems, etc.)
-      base = [ ./hardware-configuration.nix ];
+      base = [
+        ./hardware-configuration.nix
+        ./disks.nix
+      ];
       # Thematic modules (boot, networking, services, etc.)
-      thematic = [ ./modules ];
+      thematic = [
+        ./modules
+        ./hjem.nix
+      ];
       # External flake modules
-      external = [ inputs.cachyos-settings.nixosModules.default ];
+      external = [
+        inputs.cachyos-settings.nixosModules.default
+        inputs.nur.modules.nixos.default
+        inputs.disko.nixosModules.disko
+        inputs.hjem.nixosModules.default
+        inputs.chaotic.nixosModules.default
+        inputs.lanzaboote.nixosModules.lanzaboote
+        inputs.home-manager.nixosModules.home-manager
+
+      ];
     in
     base ++ thematic ++ external;
 
