@@ -61,5 +61,8 @@ hl.window_rule({ match = { class = "^nwg-look$" }, opacity = 0.85 })
 -- DMS-RULE: id=wr_1796314820578889864, name=equibop
 hl.window_rule({ match = { class = "^equibop$" }, opacity = 0.8 })
 
+-- DMS-RULE: id=wr_1796828371351435055, name=ai.storyteller.pdfcraft
+hl.window_rule({ match = { class = "^ai.storyteller.pdfcraft$" }, opacity = 0.85 })
+
 -- DMS-RULE: id=dms-window-opaque, name=DMS Window Opaque
 hl.window_rule({ match = { class = "^(dev\\.duxlabs\\.shell|com\\.danklinux\\.dms)$" }, opaque = true })

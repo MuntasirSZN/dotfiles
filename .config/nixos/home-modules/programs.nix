@@ -2,6 +2,11 @@
 
 {
   programs = {
+    nh = {
+      enable = true;
+      clean.enable = true;
+      flake = "/home/muntasir/.config/nixos";
+    };
     ghostty = {
       enable = true;
       systemd.enable = true;

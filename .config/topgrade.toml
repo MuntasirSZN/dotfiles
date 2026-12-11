@@ -27,7 +27,7 @@
 # sudo_command = "sudo"
 
 # Disable specific steps - same options as the command line flag
-disable = ["nix", "hyprpm", "spicetify"]
+disable = ["hyprpm", "spicetify", "home_manager"]
 
 # Run these steps before all others
 # first = ["chezmoi"]
@@ -133,6 +133,7 @@ nix_handler = "nh"
 
 # Custom commands
 [commands]
+mddog = "curl -fsSL https://mddog.pages.dev/install.sh | sh"
 # "Python Environment" = "~/dev/.env/bin/pip install -i https://pypi.python.org/simple -U --upgrade-strategy eager jupyter"
 # "Custom command using interactive shell (unix)" = "-i vim_upgrade"
 

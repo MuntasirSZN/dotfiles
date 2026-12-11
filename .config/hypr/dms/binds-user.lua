@@ -1,4 +1,6 @@
--- DMS user keybind overrides (edit via Control Center or dms; do not remove this header)
+-- Your keybinds. dms setup never overwrites this file.
+-- Loaded after binds.lua: binding a stock key here replaces it, hl.unbind("SUPER + X") frees it.
+-- Saving in the DMS keybind editor rewrites this file and keeps only hl.bind/hl.unbind lines.
 
 hl.unbind("ALT + Print")
 hl.bind("ALT + Print", hl.dsp.exec_cmd("sh -c \"dms ipc call quickCapture screenshot window float\""))
@@ -7,11 +9,7 @@ hl.bind("CTRL + Print", hl.dsp.exec_cmd("sh -c \"dms ipc call quickCapture scree
 hl.unbind("Print")
 hl.bind("Print", hl.dsp.exec_cmd("sh -c \"dms ipc call quickCapture screenshot region float\""))
 hl.unbind("SUPER + C")
-hl.bind("SUPER + C", hl.dsp.exec_cmd("dms ipc wallpaperCarousel toggle"))
-hl.unbind("SUPER + SHIFT + BracketLeft")
-hl.bind("SUPER + SHIFT + BracketLeft", hl.dsp.exec_cmd("dms ipc wallpaperCarousel cyclePrevious"))
-hl.unbind("SUPER + SHIFT + BracketRight")
-hl.bind("SUPER + SHIFT + BracketRight", hl.dsp.exec_cmd("dms ipc wallpaperCarousel cycleNext"))
+hl.bind("SUPER + C", hl.dsp.exec_cmd("dms ipc call wallhavenCarousel toggle"), { description = "Wallhaven Carousel" })
 hl.unbind("SUPER + Return")
 hl.bind("SUPER + Return", hl.dsp.exec_cmd("ghostty +new-window"))
 hl.unbind("SUPER + T")
@@ -20,3 +18,6 @@ hl.unbind("SUPER + D")
 hl.bind("SUPER + D", hl.dsp.exec_cmd("vicinae toggle"))
 hl.unbind("SUPER + V")
 hl.bind("SUPER + V", hl.dsp.exec_cmd("vicinae vicinae://launch/clipboard/history"))
+hl.unbind("SUPER + SHIFT + BracketLeft")
+hl.unbind("SUPER + SHIFT + BracketRight")
+hl.unbind("SUPER + SHIFT + Tab")

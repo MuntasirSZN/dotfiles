@@ -109,5 +109,143 @@
     "macSymbols": false,
     "showShortcuts": true,
     "position": "bottom_right"
+  },
+  "wallhavenCarousel": {
+    "enabled": true,
+    "tags": {
+      "wallhaven-3qg3w3.jpg": [
+        "Thomas Roisland",
+        "digital art",
+        "artwork",
+        "illustration",
+        "digital painting",
+        "ultrawide",
+        "wide screen",
+        "nature",
+        "outdoors",
+        "rain",
+        "vehicle",
+        "car"
+      ],
+      "wallhaven-d82w6j.jpg": [
+        "wdfotografie",
+        "Lake Sils",
+        "Switzerland",
+        "nature",
+        "landscape",
+        "clouds",
+        "sky",
+        "water",
+        "lake",
+        "trees",
+        "forest",
+        "snow"
+      ],
+      "wallhaven-po5ykj.jpg": [
+        "Fangpeii",
+        "digital art",
+        "artwork",
+        "illustration",
+        "digital painting",
+        "landscape",
+        "nature",
+        "outdoors",
+        "field",
+        "birds",
+        "animals",
+        "sunset"
+      ],
+      "wallhaven-w5w136.png": [
+        "Cyberpunk: Edgerunners",
+        "Cyberpunk 2077",
+        "Cyberpunk: Edgerunners 2",
+        "Capricorn (Cyberpunk: Edgerunners 2)",
+        "anime",
+        "cyberpunk",
+        "neon",
+        "night",
+        "stars",
+        "silhouette",
+        "digital art",
+        "science fiction"
+      ],
+      "wallhaven-21jo2y.png": [
+        "Craig Dorman",
+        "Lake Bled",
+        "Slovenia",
+        "nature",
+        "landscape",
+        "trees",
+        "lights",
+        "long exposure",
+        "mountains",
+        "clouds",
+        "water",
+        "lake"
+      ],
+      "wallhaven-8gpk62.jpg": [
+        "sky",
+        "stars",
+        "universe",
+        "starry night",
+        "low light",
+        "galaxy",
+        "dark background",
+        "space",
+        "photography"
+      ],
+      "wallhaven-xew98d.jpg": [
+        "forest",
+        "Scotland",
+        "greenery",
+        "ultrawide",
+        "nature",
+        "trees",
+        "leaves",
+        "low light",
+        "branch",
+        "sunlight",
+        "landscape"
+      ],
+      "wallhaven-e8r2wr.png": [
+        "TheProtagonists",
+        "clouds",
+        "space",
+        "planet",
+        "scenery",
+        "science fiction",
+        "ultrawide",
+        "digital art",
+        "space art",
+        "watermarked"
+      ],
+      "wallhaven-xewdj3.jpg": [
+        "space",
+        "gravity",
+        "singularity",
+        "abstract",
+        "simple background",
+        "stars",
+        "dark background",
+        "galaxy",
+        "centered",
+        "space art",
+        "black holes"
+      ],
+      "wallhaven-xewpdo.jpg": [
+        "Richard Vincent Shields",
+        "digital art",
+        "digital painting",
+        "concept art",
+        "illustration",
+        "artwork",
+        "fantasy art",
+        "fantasy architecture",
+        "environment",
+        "medieval",
+        "ultrawide",
+        "wide screen"
+      ]
+    }
   }
 }

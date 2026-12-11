@@ -601,23 +601,6 @@
       }
     },
     {
-      "id": "lw_1793259066410_q8qmoavya",
-      "widgetType": "cavaVisualizer",
-      "name": "Cava Visualizer",
-      "enabled": true,
-      "config": {
-        "syncPositionAcrossScreens": true,
-        "displayPreferences": [
-          "all"
-        ],
-        "opacity": 80,
-        "barCount": 60,
-        "vizMode": "bars",
-        "orientation": "horizontal",
-        "barSpacing": 3
-      }
-    },
-    {
       "id": "lw_1793259081858_x0hp9ert8",
       "widgetType": "lockNotifications",
       "name": "Notifications",
@@ -911,20 +894,33 @@
       }
     },
     {
-      "id": "gw_lw_1793259120988_5sy3v74x8",
-      "widgetType": "lockPower",
-      "name": "Power",
+      "id": "greeter_session",
+      "widgetType": "greeterSession",
+      "enabled": true,
+      "config": {
+        "displayPreferences": [
+          "all"
+        ],
+        "syncPositionAcrossScreens": true
+      }
+    },
+    {
+      "id": "gw_1796644848942_gyucr5aut",
+      "widgetType": "lockDate",
+      "name": "Date",
       "enabled": true,
       "config": {
         "syncPositionAcrossScreens": true,
         "displayPreferences": [
           "all"
         ],
-        "shape": "cookie9"
+        "format": "short",
+        "colorMode": "default",
+        "customColor": "#ffffff"
       }
     },
     {
-      "id": "gw_lw_1793259206135_zzgu38fpc",
+      "id": "gw_1796644851150_s86n6dlqy",
       "widgetType": "lockStatus",
       "name": "Status",
       "enabled": true,
@@ -939,18 +935,20 @@
       }
     },
     {
-      "id": "greeter_session",
-      "widgetType": "greeterSession",
+      "id": "gw_1796644855134_f91kfzlal",
+      "widgetType": "lockPower",
+      "name": "Power",
       "enabled": true,
       "config": {
+        "syncPositionAcrossScreens": true,
         "displayPreferences": [
           "all"
         ],
-        "syncPositionAcrossScreens": true
+        "shape": "cookie9"
       }
     },
     {
-      "id": "gw_1794729611656_euqx33gg0",
+      "id": "gw_1796644861798_rproviht9",
       "widgetType": "desktopClock",
       "name": "Clock",
       "enabled": true,
@@ -967,21 +965,6 @@
           "all"
         ],
         "autoPosition": false
-      }
-    },
-    {
-      "id": "gw_1794730252603_e1vf0ozap",
-      "widgetType": "lockDate",
-      "name": "Date",
-      "enabled": true,
-      "config": {
-        "syncPositionAcrossScreens": true,
-        "displayPreferences": [
-          "all"
-        ],
-        "format": "short",
-        "colorMode": "default",
-        "customColor": "#ffffff"
       }
     }
   ],
@@ -1101,5 +1084,7 @@
   "displayShowDisconnected": true,
   "displayProfileAutoSelect": false,
   "batteryChargeLimit": 99,
-  "matugenTemplateVencord": false
+  "matugenTemplateVencord": false,
+  "lockScreenVideoCycling": true,
+  "lockScreenVideoPath": "/home/muntasir/Pictures/Wallpapers/wallpapers"
 }

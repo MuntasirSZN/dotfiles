@@ -114,7 +114,6 @@ let
     adw-gtk3
     ddcutil
     cachix
-    nh
     kdePackages.kdeconnect-kde
     udisks
     amberol
