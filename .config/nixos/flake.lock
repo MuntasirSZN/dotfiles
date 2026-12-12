@@ -30,11 +30,11 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1796926284,
-        "narHash": "sha256-PZHgWnaU1gTjDrT6RMuhKdXPZH58NAbLrStv1IGILnk=",
+        "lastModified": 1797014664,
+        "narHash": "sha256-stG08EsIQBo7yJj/J7qzgkSK3WbW/Oi83cONwOjLovI=",
         "owner": "chaotic-cx",
         "repo": "nyx",
-        "rev": "e6120635d718a4cd8f1348185ddbfdc5960a3a6c",
+        "rev": "5c80743f09da39469e63f5e316be941a6b4924b1",
         "type": "github"
       },
       "original": {
@@ -252,11 +252,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796790674,
-        "narHash": "sha256-QaGnMLLsQ5OAAZmbvCPVN3gzJbgQKctlXnc/ObujPvY=",
+        "lastModified": 1797038586,
+        "narHash": "sha256-BAeblF1vhRSieACIPO/f7nRQf3Sg+SjUnzUfTohkbkg=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "24e60be4c1e46ad242ef55631be1eabcb5f4065e",
+        "rev": "0b24159c6be524bdfa9f757e679c3d3f35cae85e",
         "type": "github"
       },
       "original": {
@@ -308,7 +308,7 @@
     "mybase_blocklist": {
       "flake": false,
       "locked": {
-        "narHash": "sha256-60BrjoC3E6qofrvE5LW8SHrk87gmUcsUrrWhGl3dizI=",
+        "narHash": "sha256-rdCn5AOfDMiGOm0Es95bX9yNC3WYnYpIq8P/NetGz40=",
         "type": "file",
         "url": "https://download.dnscrypt.info/blacklists/domains/mybase.txt"
       },
@@ -355,11 +355,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1796541329,
-        "narHash": "sha256-JrxHJS0a3/yfWFvNxtZHtzHxy4xkAbDoJtRHNwe8sEE=",
-        "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+        "lastModified": 1796840808,
+        "narHash": "sha256-/BtPGTioJrhfoKmAmXocXl74Wx/yhWGm0HCiJ/Fvmmk=",
+        "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1137158.f13cc2263db2/nixexprs.tar.zst"
+        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1139489.a349d4b3ce42/nixexprs.tar.zst"
       },
       "original": {
         "type": "tarball",
@@ -417,11 +417,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797001857,
-        "narHash": "sha256-YgncOWL9UrPk+tWsv5RbIv97tacp0BaxzDkfVA7p5UE=",
+        "lastModified": 1797078617,
+        "narHash": "sha256-fa3MfQHWykupqJdWzV9NbdjirhvVxZgvTX5aGuy2ZIk=",
         "owner": "nix-community",
         "repo": "NUR",
-        "rev": "b302cb95ed18d526a453105f0be1454da6dc3e65",
+        "rev": "67f2ca63877d6e5e47efef1f2d3f236c3d10216c",
         "type": "github"
       },
       "original": {
