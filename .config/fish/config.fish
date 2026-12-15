@@ -1,3 +1,11 @@
+if set -q SSH_CONNECTION
+    set -gx EDITOR nano
+    set -gx TERM xterm-256color
+else
+    set -gx EDITOR nvim
+    set -gx TERM xterm-ghostty
+end
+
 fish_config theme choose catppuccin-mocha --color-theme=dark
 fenv source /etc/profiles/per-user/$USER/etc/profile.d/hm-session-vars.sh
 
@@ -27,14 +35,6 @@ if status is-interactive
     starship init fish | source
     # @fish-lsp-disable-next-line 7001
     enable_transience
-
-    if set -q SSH_CONNECTION
-        set -gx EDITOR nano
-        set -gx TERM xterm-256color
-    else
-        set -gx EDITOR nvim
-        set -gx TERM xterm-ghostty
-    end
 
     alias gearlever="flatpak run it.mijorus.gearlever"
 

@@ -11,7 +11,7 @@
 
   "logo": {
     "source": "/home/muntasir/.config/fastfetch/logo.png",
-    "type": "kitty",
+    "type": "kitty-direct",
     "width": 28,
     "height": 12,
     "preserveAspectRatio": true,
