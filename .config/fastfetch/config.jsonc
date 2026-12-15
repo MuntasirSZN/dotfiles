@@ -10,7 +10,7 @@
   },
 
   "logo": {
-    "source": "logo.png",
+    "source": "/home/muntasir/.config/fastfetch/logo.png",
     "type": "kitty",
     "width": 28,
     "height": 12,
