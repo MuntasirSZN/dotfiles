@@ -6,6 +6,7 @@
 
 let
   packages = with pkgs; [
+    inkscape
     materialgram
     qbittorrent
     stremio-linux-shell
@@ -17,7 +18,6 @@ let
     pdfcraft
     photocraft
     wordcraft
-    zapfast
     gnome-maps
     efibootmgr
     exiftool

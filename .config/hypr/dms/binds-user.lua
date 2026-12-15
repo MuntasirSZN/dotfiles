@@ -21,3 +21,5 @@ hl.bind("SUPER + V", hl.dsp.exec_cmd("vicinae vicinae://launch/clipboard/history
 hl.unbind("SUPER + SHIFT + BracketLeft")
 hl.unbind("SUPER + SHIFT + BracketRight")
 hl.unbind("SUPER + SHIFT + Tab")
+hl.unbind("SUPER + X")
+hl.bind("SUPER + X", hl.dsp.exec_cmd("dms ipc call fullscreenPowerMenu toggle"))

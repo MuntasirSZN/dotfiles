@@ -1,160 +1,72 @@
 {
-  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
-  "logo": {
-    "padding": {
-      "top": 3
-    }
-  },
   "display": {
-    "separator": " 󰑃 "
+    "color": {
+      "keys": "#ffffff",
+    },
+    "key": {
+      "width": 14,
+    },
+    "separator": "  ",
+  },
+
+  "logo": {
+    "source": "logo.png",
+    "type": "kitty",
+    "width": 28,
+    "height": 12,
+    "preserveAspectRatio": true,
   },
   "modules": [
+    "break",
     {
-      "type": "custom",
-      "format": "\u001b[90m╭──────────────────────────────   ───────────────────────────────╮"
+      "color": {
+        "at": "#666666",
+        "host": "#ff8a8a",
+        "user": "#ff8a8a",
+      },
+      "type": "title",
     },
+    "break",
     {
-      "type": "custom",
-      "keyWidth": 10,
-      "format": "                           🖥️ Hyprpc"
-    },
-    {
-      "type": "custom",
-      "format": "\u001b[90m╰──────────────────────────────   ───────────────────────────────╯"
-    },
-    {
-      "type": "colors",
-      "paddingLeft": 25,
-      "symbol": "circle"
-    },
-    {
-      "type": "custom",
-      "format": "╭──────────────────────────────   ───────────────────────────────╮",
-      "outputColor": "yellow"
-    },
-    {
+      "format": "{pretty-name}",
+      "key": "  OS",
+      "keyColor": "#71b7ff",
       "type": "os",
-      "key": " Distro",
-      "keyColor": "yellow",
     },
     {
+      "key": " 󰌽 Kernel",
+      "keyColor": "#d2a8ff",
       "type": "kernel",
-      "key": "│ ├",
-      "keyColor": "yellow"
     },
     {
-      "type": "packages",
-      "key": "│ ├󰏖",
-      "keyColor": "yellow"
-    },
-    {
-      "type": "shell",
-      "key": "│ └",
-      "keyColor": "yellow"
-    },
-    {
+      "format": "{pretty-name}",
+      "key": "  WM",
+      "keyColor": "#ff8a8a",
       "type": "wm",
-      "key": " Window Manager",
-      "keyColor": "blue"
     },
     {
-      "type": "wmtheme",
-      "key": "│ ├󰉼",
-      "keyColor": "blue"
+      "format": "{pretty-name}",
+      "key": "  Shell",
+      "keyColor": "#8ddb8c",
+      "type": "shell",
     },
     {
-      "type": "icons",
-      "key": "│ ├󰀻",
-      "keyColor": "blue"
-    },
-    {
-      "type": "cursor",
-      "key": "│ ├",
-      "keyColor": "blue",
-      "format": "{theme~0,14}... ({size}px)"
-    },
-    {
-      "type": "terminalfont",
-      "key": "│ ├",
-      "keyColor": "blue"
-    },
-    {
-      "type": "terminal",
-      "key": "│ └",
-      "keyColor": "blue"
-    },
-    {
-      "type": "host",
-      "key": "󰌢 System",
-      "keyColor": "green"
-    },
-    {
-      "type": "cpu",
-      "key": "│ ├󰻠",
-      "keyColor": "green"
-    },
-    {
-      "type": "gpu",
-      "key": "│ ├󰻑",
-      "keyColor": "green"
-    },
-    {
-      "type": "display",
-      "key": "│ ├󰍹",
-      "keyColor": "green",
-      "compactType": "original-with-refresh-rate"
-    },
-    {
-      "type": "memory",
-      "key": "│ ├󰾆",
-      "keyColor": "green"
-    },
-    {
-      "type": "swap",
-      "key": "│ ├󰓡",
-      "keyColor": "green"
-    },
-    {
-      "type": "disk",
-      "key": "│ ├󰋊",
-      "keyColor": "green"
-    },
-    {
+      "key": " 󰔚 Uptime",
+      "keyColor": "#d2b45f",
       "type": "uptime",
-      "key": "│ ├󰅐",
-      "keyColor": "green"
     },
     {
-      "type": "display",
-      "key": "│ └󰍹",
-      "keyColor": "green"
+      "format": "{used} / {total}",
+      "key": "  Ram",
+      "keyColor": "#71b7ff",
+      "type": "memory",
     },
     {
-      "type": "sound",
-      "key": "  Audio",
-      "keyColor": "cyan"
-    },
-    {
-      "type": "player",
-      "key": "│ ├󰥠",
-      "keyColor": "cyan"
-    },
-    {
-      "type": "media",
-      "key": "│ └󰝚",
-      "keyColor": "cyan",
-      "format": "{combined~0,30}"
-    },
-    {
-      "type": "custom",
-      "format": "╰─────────────────────────────   ──────────────────────────────╯",
-      "outputColor": "cyan"
-    },
-    {
+      "format": "{pretty-name}",
+      "key": " 󰸱 Color",
+      "symbol": "circle",
       "type": "colors",
-      "paddingLeft": 24,
-      "symbol": "circle"
     },
-    "break"
-  ]
+    "break",
+  ],
 }

@@ -247,5 +247,12 @@
         "wide screen"
       ]
     }
+  },
+  "fullscreenPowerMenu": {
+    "enabled": true,
+    "showHibernate": true,
+    "showSoftReboot": true,
+    "showSwitchUser": true,
+    "showFirmware": true
   }
 }
