@@ -17,5 +17,6 @@ log_file = "getquotes.log"
 rainbow_mode = false
 layout = "box"
 box_corners = "rounded"
-theme_color = "#94e2d5"
+theme_color = "#89dceb"
 author_style = "#89b4fa"
+nested_quote_style = "#f38ba8"

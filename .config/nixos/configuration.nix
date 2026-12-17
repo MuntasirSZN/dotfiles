@@ -24,7 +24,7 @@
         inputs.chaotic.nixosModules.default
         inputs.lanzaboote.nixosModules.lanzaboote
         inputs.home-manager.nixosModules.home-manager
-
+        inputs.biopass.nixosModules.biopass
       ];
     in
     base ++ thematic ++ external;

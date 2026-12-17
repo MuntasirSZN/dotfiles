@@ -1,7 +1,7 @@
 {
   "display": {
     "color": {
-      "keys": "#ffffff",
+      "keys": "#bac2de",
     },
     "key": {
       "width": 14,
@@ -20,9 +20,9 @@
     "break",
     {
       "color": {
-        "at": "#666666",
-        "host": "#ff8a8a",
-        "user": "#ff8a8a",
+        "at": "#45475a",
+        "host": "#f38ba8",
+        "user": "#f38ba8",
       },
       "type": "title",
     },
@@ -30,35 +30,35 @@
     {
       "format": "{pretty-name}",
       "key": "  OS",
-      "keyColor": "#71b7ff",
+      "keyColor": "#89b4fa",
       "type": "os",
     },
     {
       "key": " 󰌽 Kernel",
-      "keyColor": "#d2a8ff",
+      "keyColor": "#cba6f7",
       "type": "kernel",
     },
     {
       "format": "{pretty-name}",
       "key": "  WM",
-      "keyColor": "#ff8a8a",
+      "keyColor": "#f38ba8",
       "type": "wm",
     },
     {
       "format": "{pretty-name}",
       "key": "  Shell",
-      "keyColor": "#8ddb8c",
+      "keyColor": "#a6e3a1",
       "type": "shell",
     },
     {
       "key": " 󰔚 Uptime",
-      "keyColor": "#d2b45f",
+      "keyColor": "#f9e2af",
       "type": "uptime",
     },
     {
       "format": "{used} / {total}",
       "key": "  Ram",
-      "keyColor": "#71b7ff",
+      "keyColor": "#74c7ec",
       "type": "memory",
     },
     {

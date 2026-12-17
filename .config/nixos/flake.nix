@@ -48,6 +48,7 @@
       url = "github:feel-co/hjem";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    biopass.url = "github:phucvinh57/biopass";
     # HACK: This is a temporary workaround until https://github.com/NixOS/nixpkgs/pull/594228 is merged.
     mynixosfork.url = "github:MuntasirSZN/nixpkgs/new-appmanager";
   };

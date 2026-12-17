@@ -7,6 +7,16 @@
 
 {
   programs = {
+    biopass = {
+      enable = true;
+      services = [
+        "sudo"
+        "login"
+        "dms-greeter"
+        "polkit-1"
+        "su"
+      ];
+    };
     # capSysNice isnt enabled, causes failed to inherit capabilities: Operation not permitted.
     # Ananicy-cpp with cachyos-rules is enough, it nices it automatically.
     gamescope = {
