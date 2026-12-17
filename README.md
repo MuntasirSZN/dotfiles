@@ -44,6 +44,9 @@ curl -s https://raw.githubusercontent.com/MuntasirSZN/dotfiles/main/install.sh -
 
 ```sh
 sudo nixos-rebuild switch --flake ~/.dotfiles/.config/nixos#nixos
+
+# After this, use nh os switch
+nh os switch
 ```
 
 ## Contributing
