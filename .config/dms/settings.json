@@ -1086,5 +1086,6 @@
   "batteryChargeLimit": 99,
   "matugenTemplateVencord": false,
   "lockScreenVideoCycling": true,
-  "lockScreenVideoPath": "/home/muntasir/Pictures/Wallpapers/wallpapers"
+  "lockScreenVideoPath": "/home/muntasir/Pictures/Wallpapers/wallpapers",
+  "displayNameMode": "system"
 }
