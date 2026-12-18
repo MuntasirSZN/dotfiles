@@ -1,5 +1,23 @@
 {
   "nodes": {
+    "biopass": {
+      "inputs": {
+        "nixpkgs": "nixpkgs"
+      },
+      "locked": {
+        "lastModified": 1797479885,
+        "narHash": "sha256-2NlFAhH1MgKtLVSEmEOLieKTbb/HlATo8aJ8XaH+1+k=",
+        "owner": "phucvinh57",
+        "repo": "biopass",
+        "rev": "39bfe485e1586f079bfa91dc68c85488011f49a3",
+        "type": "github"
+      },
+      "original": {
+        "owner": "phucvinh57",
+        "repo": "biopass",
+        "type": "github"
+      }
+    },
     "cachyos-settings": {
       "inputs": {
         "flake-parts": "flake-parts",
@@ -27,14 +45,14 @@
       "inputs": {
         "flake-schemas": "flake-schemas",
         "home-manager": "home-manager",
-        "nixpkgs": "nixpkgs"
+        "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1797442796,
-        "narHash": "sha256-OQBH/nreLAL/YwO3zz3xxF2KZMHXGa2u7hvqoZcbPak=",
+        "lastModified": 1797521523,
+        "narHash": "sha256-pj/jIBoEg/phSJ/4GZpKjJKWTGVq4QNjlBM0vR4fJ2o=",
         "owner": "chaotic-cx",
         "repo": "nyx",
-        "rev": "4ed9408a13e986b14298fde73cbbb349a609e740",
+        "rev": "48d3d73004276a8eaf66803190eb0d3cb5402b6d",
         "type": "github"
       },
       "original": {
@@ -66,11 +84,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797255597,
-        "narHash": "sha256-JmALrym7jFLg1smW4prFfy1QQRjbe61HKHvqlVOuNlk=",
+        "lastModified": 1797487853,
+        "narHash": "sha256-VIwO+hqaTPucB9gInsZNw3VCpLr+irPc+nq6IVZhpAc=",
         "owner": "nix-community",
         "repo": "disko",
-        "rev": "6a4d8dfe4ae5803b9a16c7312cd37376afe2cdcb",
+        "rev": "a4a30114d91417e1cb2e211418eb8a952cbfd760",
         "type": "github"
       },
       "original": {
@@ -291,7 +309,7 @@
     "mybase_blocklist": {
       "flake": false,
       "locked": {
-        "narHash": "sha256-fJMglQ2gw8dCUUMe/feY7XifzD7zAled0Any665tXoM=",
+        "narHash": "sha256-bdoQVmdQkTuXOhMcoUXfn5CXo8Ku9cPzT9SOGMlg4AQ=",
         "type": "file",
         "url": "https://download.dnscrypt.info/blacklists/domains/mybase.txt"
       },
@@ -338,15 +356,18 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1797333387,
-        "narHash": "sha256-Tc0WyYoS6/KxHqm+f/ooxVXN+gkCKskTbI52wMeiFdI=",
-        "rev": "0e38b80e89954d74990f056730ca713b6d95cdd6",
-        "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1143173.0e38b80e8995/nixexprs.tar.zst"
+        "lastModified": 1794872590,
+        "narHash": "sha256-E+XLAfnC7+bdr4qlEgRv6cdGmiqTU5oeFNKCha7epqQ=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "f68407657ad294471eb4b2e65d193df26edf729f",
+        "type": "github"
       },
       "original": {
-        "type": "tarball",
-        "url": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst"
+        "owner": "NixOS",
+        "ref": "nixos-26.05",
+        "repo": "nixpkgs",
+        "type": "github"
       }
     },
     "nixpkgs-lib": {
@@ -392,6 +413,19 @@
         "url": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst"
       }
     },
+    "nixpkgs_3": {
+      "locked": {
+        "lastModified": 1797460341,
+        "narHash": "sha256-vaHcLEvJYSWZxA8JACbMyoInlrige/XJbC8mJBsitds=",
+        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+        "type": "tarball",
+        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1143916.23bf3288d87f/nixexprs.tar.zst"
+      },
+      "original": {
+        "type": "tarball",
+        "url": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst"
+      }
+    },
     "nur": {
       "inputs": {
         "flake-parts": "flake-parts_3",
@@ -400,11 +434,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797477123,
-        "narHash": "sha256-SbTdSzROPyMK2iML3QkBSEAoPg8dOnuBnOy5o5P2z9g=",
+        "lastModified": 1797560178,
+        "narHash": "sha256-D7zvTlV3kgslszFh7xkQHq1VuegMXIWO4d28kfCCBUM=",
         "owner": "nix-community",
         "repo": "NUR",
-        "rev": "a52b6c326cee394262f96dbeab93dcce7b4c777f",
+        "rev": "c73e749e0d3dcbcdc3b926c74e27e2befff19dcc",
         "type": "github"
       },
       "original": {
@@ -437,6 +471,7 @@
     },
     "root": {
       "inputs": {
+        "biopass": "biopass",
         "cachyos-settings": "cachyos-settings",
         "chaotic": "chaotic",
         "disko": "disko",
@@ -446,7 +481,7 @@
         "mybase_blocklist": "mybase_blocklist",
         "mynixosfork": "mynixosfork",
         "nix-index-database": "nix-index-database",
-        "nixpkgs": "nixpkgs_2",
+        "nixpkgs": "nixpkgs_3",
         "nur": "nur",
         "spicetify-nix": "spicetify-nix",
         "zen-browser": "zen-browser"
