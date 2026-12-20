@@ -817,7 +817,7 @@
           "id": "daily",
           "w": 4,
           "h": 2,
-          "forecast": "chart",
+          "forecast": "cards",
           "col": 0,
           "row": 6
         },
