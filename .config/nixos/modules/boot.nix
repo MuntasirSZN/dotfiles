@@ -63,6 +63,7 @@
     plymouth = {
       enable = true;
       theme = "cross_hud";
+      font = "${pkgs.geist-font}/share/fonts/truetype/Geist-Regular.ttf";
       themePackages = with pkgs; [
         (adi1090x-plymouth-themes.override {
           selected_themes = [ "cross_hud" ];

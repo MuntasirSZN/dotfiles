@@ -135,6 +135,7 @@ nix_handler = "nh"
 [commands]
 mddog = "curl -fsSL https://mddog.pages.dev/install.sh | sh"
 leaf = "leaf upgrade"
+numes = "numes update"
 # "Python Environment" = "~/dev/.env/bin/pip install -i https://pypi.python.org/simple -U --upgrade-strategy eager jupyter"
 # "Custom command using interactive shell (unix)" = "-i vim_upgrade"
 

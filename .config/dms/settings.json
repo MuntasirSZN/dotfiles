@@ -86,7 +86,7 @@
       "w": 4,
       "h": 1,
       "col": 0,
-      "row": 4
+      "row": 6
     },
     {
       "id": "diskUsage",
@@ -95,8 +95,8 @@
       "mountPath": "/home",
       "w": 4,
       "h": 1,
-      "col": 4,
-      "row": 4
+      "col": 0,
+      "row": 8
     },
     {
       "id": "darkMode",
@@ -104,7 +104,7 @@
       "w": 4,
       "h": 1,
       "col": 0,
-      "row": 5
+      "row": 4
     },
     {
       "id": "idleInhibitor",
@@ -112,23 +112,23 @@
       "w": 4,
       "h": 1,
       "col": 4,
-      "row": 5
+      "row": 6
     },
     {
       "id": "wifi",
       "enabled": true,
       "w": 4,
       "h": 1,
-      "col": 0,
-      "row": 6
+      "col": 4,
+      "row": 4
     },
     {
       "id": "colorPicker",
       "enabled": true,
       "w": 4,
       "h": 1,
-      "col": 4,
-      "row": 6
+      "col": 0,
+      "row": 7
     },
     {
       "id": "plugin_dankKDEConnect",
@@ -136,23 +136,15 @@
       "w": 4,
       "h": 1,
       "col": 0,
-      "row": 7
-    },
-    {
-      "id": "plugin_quickCapture",
-      "enabled": true,
-      "w": 4,
-      "h": 1,
-      "col": 4,
-      "row": 7
+      "row": 5
     },
     {
       "id": "plugin_screenkey",
       "enabled": true,
       "w": 4,
       "h": 1,
-      "col": 0,
-      "row": 8
+      "col": 4,
+      "row": 7
     },
     {
       "id": "edit",
@@ -167,7 +159,17 @@
       "id": "builtin_cups",
       "enabled": true,
       "w": 4,
-      "h": 1
+      "h": 1,
+      "col": 4,
+      "row": 8
+    },
+    {
+      "id": "builtin_display_profiles",
+      "enabled": true,
+      "w": 4,
+      "h": 1,
+      "col": 4,
+      "row": 5
     }
   ],
   "appIdSubstitutions": [
@@ -979,20 +981,13 @@
       "id": "weather",
       "w": 1,
       "h": 1,
-      "col": 2,
-      "row": 0
-    },
-    {
-      "id": "notifications",
-      "w": 3,
-      "h": 5,
-      "col": 3,
-      "row": 0
+      "col": 5,
+      "row": 1
     },
     {
       "id": "calendar",
       "w": 3,
-      "h": 3,
+      "h": 5,
       "col": 0,
       "row": 1
     },
@@ -1000,35 +995,56 @@
       "id": "media",
       "w": 3,
       "h": 1,
-      "col": 0,
-      "row": 4
+      "col": 3,
+      "row": 0
     },
     {
       "id": "user",
-      "w": 2,
+      "w": 3,
       "h": 1,
       "col": 0,
       "row": 0
     },
     {
       "id": "network",
-      "w": 2,
+      "w": 3,
       "h": 1,
-      "col": 0,
-      "row": 5
+      "col": 3,
+      "row": 3
     },
     {
       "id": "disk",
-      "w": 2,
+      "w": 3,
       "h": 1,
-      "col": 2,
-      "row": 5
+      "col": 3,
+      "row": 2
     },
     {
       "id": "wellbeing",
-      "w": 2,
+      "w": 3,
+      "h": 1,
+      "col": 3,
+      "row": 4
+    },
+    {
+      "id": "cpu",
+      "w": 1,
+      "h": 1,
+      "col": 3,
+      "row": 1
+    },
+    {
+      "id": "memory",
+      "w": 1,
       "h": 1,
       "col": 4,
+      "row": 1
+    },
+    {
+      "id": "plugin_quickCapture",
+      "w": 3,
+      "h": 1,
+      "col": 3,
       "row": 5
     }
   ],
@@ -1087,5 +1103,6 @@
   "matugenTemplateVencord": false,
   "lockScreenVideoCycling": true,
   "lockScreenVideoPath": "/home/muntasir/Pictures/Wallpapers/wallpapers",
-  "displayNameMode": "system"
+  "displayNameMode": "system",
+  "lockPamExternallyManaged": true
 }

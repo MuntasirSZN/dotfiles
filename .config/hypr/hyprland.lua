@@ -1,1 +1,1 @@
-/nix/store/hizq9k52m6db0i0152l1lflvz7lb1n6p-home-manager-files/.config/hypr/hyprland.lua
+/nix/store/kkx9c7mv4s34wv6l21fyc9k3f804jlhj-home-manager-files/.config/hypr/hyprland.lua

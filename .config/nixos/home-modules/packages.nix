@@ -8,7 +8,6 @@ let
   packages = with pkgs; [
     inkscape
     materialgram
-    qbittorrent
     stremio-linux-shell
     zulip
     zoom-us

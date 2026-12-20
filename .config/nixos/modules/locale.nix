@@ -1,5 +1,5 @@
 # Time zone, locale, console settings.
-_:
+{ lib, config, ... }:
 
 {
   time.timeZone = "Asia/Dhaka";
@@ -10,7 +10,13 @@ _:
   };
 
   console = {
-    useXkbConfig = true;
     earlySetup = true;
+    useXkbConfig = true;
   };
+
+  environment.etc."vconsole.conf".text = lib.mkForce ''
+    KEYMAP=${config.console.keyMap}
+    XKBLAYOUT=${config.services.xserver.xkb.layout}
+    XKBOPTIONS="${config.services.xserver.xkb.options}"
+  '';
 }

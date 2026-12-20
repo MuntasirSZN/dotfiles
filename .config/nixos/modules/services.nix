@@ -162,7 +162,7 @@
       enable = true;
       xkb = {
         layout = "us";
-        options = "caps:escape";
+        options = "caps:escape,numpad:mac";
       };
     };
 
