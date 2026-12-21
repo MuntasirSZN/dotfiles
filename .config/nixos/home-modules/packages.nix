@@ -6,6 +6,7 @@
 
 let
   packages = with pkgs; [
+    zapfast
     inkscape
     materialgram
     stremio-linux-shell

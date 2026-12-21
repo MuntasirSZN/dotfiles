@@ -1074,6 +1074,10 @@
     {
       "id": "notifications",
       "enabled": true
+    },
+    {
+      "id": "settings",
+      "enabled": false
     }
   ],
   "terminalPalette": "low",
