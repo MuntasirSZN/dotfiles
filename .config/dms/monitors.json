@@ -37,7 +37,8 @@
           "vrr": false,
           "disabled": false,
           "hyprland": {
-            "sdrEotf": "auto"
+            "sdrEotf": "auto",
+            "bitdepth": 10
           }
         }
       }

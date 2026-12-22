@@ -11,5 +11,7 @@
 # dms generated plugin checkouts; track source files individually.
 .config/dms/plugins/
 
+.tmux/plugins
+
 # browser profiles are runtime data, not dotfiles.
 .zen/

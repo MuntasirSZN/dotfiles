@@ -1102,7 +1102,7 @@
   "updaterCheckOnStart": true,
   "updaterNotify": false,
   "displayShowDisconnected": true,
-  "displayProfileAutoSelect": false,
+  "displayProfileAutoSelect": true,
   "batteryChargeLimit": 99,
   "matugenTemplateVencord": false,
   "lockScreenVideoCycling": true,

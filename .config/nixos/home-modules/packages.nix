@@ -6,6 +6,7 @@
 
 let
   packages = with pkgs; [
+    xvfb-run
     zapfast
     inkscape
     materialgram
