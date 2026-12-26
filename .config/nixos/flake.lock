@@ -28,11 +28,11 @@
         "std": "std"
       },
       "locked": {
-        "lastModified": 1798165189,
-        "narHash": "sha256-A32Zr4ikBlt0trTk69TBp1Z9E+TuwJ6/4j2GWlNR1yM=",
+        "lastModified": 1798208364,
+        "narHash": "sha256-gaaZmg1OuKXLrO0+SS74ioopjNhIMv9gUl0cRsCc0W4=",
         "owner": "Daaboulex",
         "repo": "cachyos-settings-nix",
-        "rev": "4566f0368b7178a6d18601ddb82dc1d351557484",
+        "rev": "2bfedb8e63d6a6523bae6cedce724008502f65b6",
         "type": "github"
       },
       "original": {
@@ -48,11 +48,11 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1798101913,
-        "narHash": "sha256-m93lEL3bMsOn/82ur1ngs/bTxed2w2YW6KmuWBPM89I=",
+        "lastModified": 1798201242,
+        "narHash": "sha256-81/Ly1WBAFn4yGXlW3pB2ngqM+4u1oRGnUr8cy+/hxk=",
         "owner": "chaotic-cx",
         "repo": "nyx",
-        "rev": "ed2a8c9b440d69fcf3ef60816c801c9f22025a7a",
+        "rev": "67359755c42ac613e66fde6678ae38dfbaada062",
         "type": "github"
       },
       "original": {
@@ -270,11 +270,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798081427,
-        "narHash": "sha256-jG8yArUAT/y+3AZhlIkb5jQvKiLwk5zS7Osvq5U5FvY=",
+        "lastModified": 1798249372,
+        "narHash": "sha256-yM6W4sQ/zq3zhPxuGWHf+3YWEmdH2kLDiOzrBLToFt4=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "46141248e1f027240150fe3c140c25ec66523efa",
+        "rev": "b6cc56a63aff4bbf35f9b147820d3ff55a4acdce",
         "type": "github"
       },
       "original": {
@@ -309,7 +309,7 @@
     "mybase_blocklist": {
       "flake": false,
       "locked": {
-        "narHash": "sha256-CVMGq5Y/ZZdc0Y18OQg/KVGyB0bmxOGbOnhV8T/PqxI=",
+        "narHash": "sha256-ZpDU1faI0rZDmQpdfBe8Oka8h8453QU4P2Ld1ewAPkk=",
         "type": "file",
         "url": "https://download.dnscrypt.info/blacklists/domains/mybase.txt"
       },
@@ -415,11 +415,11 @@
     },
     "nixpkgs_3": {
       "locked": {
-        "lastModified": 1797460341,
-        "narHash": "sha256-vaHcLEvJYSWZxA8JACbMyoInlrige/XJbC8mJBsitds=",
-        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+        "lastModified": 1798133650,
+        "narHash": "sha256-ejmD5mC0S2N2E7mJDaY4AW9CZSJ1CThjysHPc/swVrg=",
+        "rev": "cdaea047fcab9e534ffff5011e32872ec500665d",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1143916.23bf3288d87f/nixexprs.tar.zst"
+        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1151249.cdaea047fcab/nixexprs.tar.zst"
       },
       "original": {
         "type": "tarball",
@@ -434,11 +434,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798168578,
-        "narHash": "sha256-gPQGhxkIwwGn2mLxrwunh2s49xq2zuPbw5CwAscRqIQ=",
+        "lastModified": 1798255115,
+        "narHash": "sha256-YyGjG9oq8Ae3yvk6ihR7peYpxCqR405SF0MTCsq4ksE=",
         "owner": "nix-community",
         "repo": "NUR",
-        "rev": "9355ed7ab076d130ad9d8cdc4573827f6355ab23",
+        "rev": "e963b100807e79b3fa01f2fd181deec2c653484c",
         "type": "github"
       },
       "original": {
@@ -542,11 +542,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798153845,
-        "narHash": "sha256-LsVhK+GDPdLe5lO1RHqtWh24FjTNQ++ortnJ8KMQomA=",
+        "lastModified": 1798197492,
+        "narHash": "sha256-kt+kYeJtICRksUxSnVgj2D+1HX6xii9dZjsUgIpGrms=",
         "owner": "Daaboulex",
         "repo": "nix-packaging-standard",
-        "rev": "7e79b12a8257cb40ab10a48efc3849911ab7718b",
+        "rev": "c391856312ab111bcf8f4d45217939d75e53e28c",
         "type": "github"
       },
       "original": {
@@ -581,11 +581,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798070494,
-        "narHash": "sha256-kL++s227tJdg7x/pz6OfDANA9kM/Ysgqd8ps+fnCHGg=",
+        "lastModified": 1798224762,
+        "narHash": "sha256-Lwo1QngGoScfLQkmcUl9FvT8jxcRMZJuJV9/oeZAXzY=",
         "owner": "0xc000022070",
         "repo": "zen-browser-flake",
-        "rev": "740861e0cf729d9cde7288bb9d2ab403ba21b989",
+        "rev": "381367fc438b09f7b01c13d70a459e46ccdf4de5",
         "type": "github"
       },
       "original": {
