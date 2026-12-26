@@ -6,6 +6,7 @@
 
 let
   packages = with pkgs; [
+    git-filter-repo
     xvfb-run
     zapfast
     inkscape
@@ -27,7 +28,6 @@ let
     wtype
     vulkan-tools
     libheif
-    libheif.out
     img2pdf
     tesseract
     zbar
