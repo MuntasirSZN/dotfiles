@@ -37,7 +37,7 @@ TogglePreedit=
 
 [Behavior]
 # Activate input method by default
-# ActiveByDefault=False
+ActiveByDefault=True
 # Reset state on Focus In
 # resetStateWhenFocusIn=No
 # Share Input State

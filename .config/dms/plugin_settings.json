@@ -90,7 +90,8 @@
     "cpuUsageVisualStyle": "gauge",
     "ramUsageVisualStyle": "gauge",
     "gpuTempVisualStyle": "gauge",
-    "gpuTempIconName": ""
+    "gpuTempIconName": "",
+    "resourceOrder": "cpuUsage,ramUsage,gpuTemp,cpuTemp,diskPartitionUsage,networkSpeed"
   },
   "ocrScanner": {
     "enabled": true,

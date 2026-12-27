@@ -41,11 +41,29 @@
         "type": "github"
       }
     },
+    "cast-helper": {
+      "inputs": {
+        "nixpkgs": "nixpkgs_2"
+      },
+      "locked": {
+        "lastModified": 1798298675,
+        "narHash": "sha256-qfSOh4sAaI3+7NSwH5FGZWiWC6ovWI0gv6UU009DCB8=",
+        "owner": "Conava",
+        "repo": "cast-helper",
+        "rev": "dedc684d9571e17eab7696e0dde59d32a6df2ec7",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Conava",
+        "repo": "cast-helper",
+        "type": "github"
+      }
+    },
     "chaotic": {
       "inputs": {
         "flake-schemas": "flake-schemas",
         "home-manager": "home-manager",
-        "nixpkgs": "nixpkgs_2"
+        "nixpkgs": "nixpkgs_3"
       },
       "locked": {
         "lastModified": 1798322235,
@@ -402,15 +420,18 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1798133650,
-        "narHash": "sha256-ejmD5mC0S2N2E7mJDaY4AW9CZSJ1CThjysHPc/swVrg=",
-        "rev": "cdaea047fcab9e534ffff5011e32872ec500665d",
-        "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1151249.cdaea047fcab/nixexprs.tar.zst"
+        "lastModified": 1797460341,
+        "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+        "type": "github"
       },
       "original": {
-        "type": "tarball",
-        "url": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst"
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
       }
     },
     "nixpkgs_3": {
@@ -426,6 +447,19 @@
         "url": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst"
       }
     },
+    "nixpkgs_4": {
+      "locked": {
+        "lastModified": 1798271609,
+        "narHash": "sha256-ImXzMF0uU8QIoXfKlrcpfTsa22ICVBPxGHyh2TgRhAQ=",
+        "rev": "08188e72276848880a783b2a36619fe3766f3173",
+        "type": "tarball",
+        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1152056.08188e722768/nixexprs.tar.zst"
+      },
+      "original": {
+        "type": "tarball",
+        "url": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst"
+      }
+    },
     "nur": {
       "inputs": {
         "flake-parts": "flake-parts_3",
@@ -434,11 +468,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798340139,
-        "narHash": "sha256-myNOBSsEYEHy5hbTCWQKC2XxPhjkkGVteZ4GOu1Mf2Y=",
+        "lastModified": 1798353607,
+        "narHash": "sha256-X4YmhdJKZ8F9RhZzkSTOC2du47WJhpv3sdg/DfzVjno=",
         "owner": "nix-community",
         "repo": "NUR",
-        "rev": "abbfe829a2b74edec37763c78b1bc1c9b20c615e",
+        "rev": "c3222e010b0864c5e12c04be6e4ab40ff9d65a3e",
         "type": "github"
       },
       "original": {
@@ -473,6 +507,7 @@
       "inputs": {
         "biopass": "biopass",
         "cachyos-settings": "cachyos-settings",
+        "cast-helper": "cast-helper",
         "chaotic": "chaotic",
         "disko": "disko",
         "hjem": "hjem",
@@ -481,7 +516,7 @@
         "mybase_blocklist": "mybase_blocklist",
         "mynixosfork": "mynixosfork",
         "nix-index-database": "nix-index-database",
-        "nixpkgs": "nixpkgs_3",
+        "nixpkgs": "nixpkgs_4",
         "nur": "nur",
         "spicetify-nix": "spicetify-nix",
         "zen-browser": "zen-browser"

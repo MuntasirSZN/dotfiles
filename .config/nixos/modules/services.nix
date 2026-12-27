@@ -7,6 +7,7 @@
 
 {
   services = {
+    cast-helper.enable = true;
     udisks2.enable = true;
     power-profiles-daemon.enable = true;
     usbguard = {

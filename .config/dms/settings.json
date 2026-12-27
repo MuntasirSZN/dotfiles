@@ -303,6 +303,10 @@
         {
           "id": "weather",
           "enabled": true
+        },
+        {
+          "id": "island",
+          "enabled": false
         }
       ],
       "rightWidgets": [
@@ -344,6 +348,10 @@
         },
         {
           "id": "notificationButton",
+          "enabled": true
+        },
+        {
+          "id": "input_method_name",
           "enabled": true
         },
         {
@@ -1217,5 +1225,7 @@
     }
   },
   "textRenderQuality": 0,
-  "compositorAnimationSlowdown": 1
+  "compositorAnimationSlowdown": 1,
+  "motionEffect": 2,
+  "hideFcitx5TrayIcon": true
 }

@@ -25,6 +25,7 @@
         inputs.lanzaboote.nixosModules.lanzaboote
         inputs.home-manager.nixosModules.home-manager
         inputs.biopass.nixosModules.biopass
+        inputs.cast-helper.nixosModules.default
       ];
     in
     base ++ thematic ++ external;

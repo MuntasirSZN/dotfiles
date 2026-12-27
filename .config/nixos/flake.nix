@@ -51,6 +51,8 @@
     biopass.url = "github:phucvinh57/biopass";
     # HACK: This is a temporary workaround until https://github.com/NixOS/nixpkgs/pull/594228 is merged.
     mynixosfork.url = "github:MuntasirSZN/nixpkgs/new-appmanager";
+
+    cast-helper.url = "github:Conava/cast-helper";
   };
 
   nixConfig = {
