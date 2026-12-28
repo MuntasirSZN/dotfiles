@@ -11,7 +11,7 @@
       enable = true;
       config = {
         font-name = "FiraCode Nerd Font Mono";
-        pallete = "custom";
+        palette = "custom";
         palette-black = "69,71,90";
         palette-red = "243,139,168";
         palette-green = "166,227,161";
@@ -31,7 +31,6 @@
         palette-foreground = "205,214,244";
         palette-background = "30,30,46";
       };
-      extraOptions = "--term xterm-256color";
       useXkbConfig = true;
     };
     bootvine.enable = true;
@@ -176,6 +175,7 @@
           t.co
           *.vntsm.com
           *.pxtrkapp.com
+          *.hsforms.net
         '';
 
         listen_addresses = [

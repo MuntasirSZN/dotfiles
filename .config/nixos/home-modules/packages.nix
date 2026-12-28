@@ -74,7 +74,6 @@ let
     lazygit
     fastfetch
     lazydocker
-    direnv
     slurp
     gpu-screen-recorder
     aflplusplus

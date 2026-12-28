@@ -36,6 +36,7 @@
   interHunkContext = 10  # merge near hunks in diffs
 [checkout]
   defaultRemote = origin
+  workers = 0
 [commit]
   gpgSign = true
   verbose = true

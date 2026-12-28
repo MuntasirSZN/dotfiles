@@ -7,6 +7,7 @@
 
 {
   programs = {
+    direnv.enable = true;
     biopass = {
       enable = true;
       services = [

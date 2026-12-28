@@ -19,7 +19,6 @@ return {
   },
   config = function()
     require("ecolog").setup({
-      vim_env = true,
       sort_var_fn = function(a, b)
         local function get_source_priority(var)
           local source = var.source or ""
