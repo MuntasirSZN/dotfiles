@@ -252,5 +252,9 @@
     "showSoftReboot": true,
     "showSwitchUser": true,
     "showFirmware": true
+  },
+  "cast": {
+    "enabled": true,
+    "quality": "balanced"
   }
 }

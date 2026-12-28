@@ -85,7 +85,7 @@
       "enabled": true,
       "w": 4,
       "h": 1,
-      "col": 0,
+      "col": 4,
       "row": 6
     },
     {
@@ -112,7 +112,7 @@
       "w": 4,
       "h": 1,
       "col": 4,
-      "row": 6
+      "row": 7
     },
     {
       "id": "wifi",
@@ -144,7 +144,7 @@
       "w": 4,
       "h": 1,
       "col": 4,
-      "row": 7
+      "row": 8
     },
     {
       "id": "edit",
@@ -161,7 +161,7 @@
       "w": 4,
       "h": 1,
       "col": 4,
-      "row": 8
+      "row": 9
     },
     {
       "id": "builtin_display_profiles",
@@ -184,8 +184,24 @@
       "enabled": true,
       "w": 4,
       "h": 1,
+      "col": 0,
+      "row": 6
+    },
+    {
+      "id": "plugin_cast",
+      "enabled": true,
+      "w": 4,
+      "h": 1,
+      "col": 0,
+      "row": 10
+    },
+    {
+      "id": "nightMode",
+      "enabled": true,
+      "w": 4,
+      "h": 1,
       "col": 4,
-      "row": 9
+      "row": 10
     }
   ],
   "appIdSubstitutions": [

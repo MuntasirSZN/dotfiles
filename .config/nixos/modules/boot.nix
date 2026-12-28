@@ -1,4 +1,4 @@
-# Bootloader, kernel, initrd, plymouth & related.
+# Bootloader, kernel, initrd & related.
 {
   lib,
   pkgs,
@@ -60,15 +60,5 @@
       "systemd.show_status=auto"
     ];
 
-    plymouth = {
-      enable = true;
-      theme = "cross_hud";
-      font = "${pkgs.nerd-fonts.fira-code}/share/fonts/truetype/NerdFonts/FiraCode/FiraCodeNerdFontMono-Medium.ttf";
-      themePackages = with pkgs; [
-        (adi1090x-plymouth-themes.override {
-          selected_themes = [ "cross_hud" ];
-        })
-      ];
-    };
   };
 }
