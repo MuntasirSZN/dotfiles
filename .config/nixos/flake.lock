@@ -339,18 +339,6 @@
         "type": "github"
       }
     },
-    "mybase_blocklist": {
-      "flake": false,
-      "locked": {
-        "narHash": "sha256-9RdSxHQlEs1pGUOl+Qqd2tAJbcYPWy0gCCd/sXRarPw=",
-        "type": "file",
-        "url": "https://download.dnscrypt.info/blacklists/domains/mybase.txt"
-      },
-      "original": {
-        "type": "file",
-        "url": "https://download.dnscrypt.info/blacklists/domains/mybase.txt"
-      }
-    },
     "mynixosfork": {
       "locked": {
         "lastModified": 1798473380,
@@ -528,12 +516,12 @@
         "hjem": "hjem",
         "home-manager": "home-manager_2",
         "lanzaboote": "lanzaboote",
-        "mybase_blocklist": "mybase_blocklist",
         "mynixosfork": "mynixosfork",
         "nix-index-database": "nix-index-database",
         "nixpkgs": "nixpkgs_4",
         "nur": "nur",
         "spicetify-nix": "spicetify-nix",
+        "systemd-nix": "systemd-nix",
         "zen-browser": "zen-browser"
       }
     },
@@ -604,6 +592,26 @@
         "owner": "Daaboulex",
         "ref": "release",
         "repo": "nix-packaging-standard",
+        "type": "github"
+      }
+    },
+    "systemd-nix": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1798558908,
+        "narHash": "sha256-9fFMrtxwU289Qez8Znb8Q0HgMAw9zm1g9aw5I1QRKH8=",
+        "owner": "lucperkins",
+        "repo": "systemd.nix",
+        "rev": "076b3ae9f60aa9611f316da152dc5d6535fedc27",
+        "type": "github"
+      },
+      "original": {
+        "owner": "lucperkins",
+        "repo": "systemd.nix",
         "type": "github"
       }
     },

@@ -40,10 +40,6 @@
       url = "github:nix-community/disko";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    mybase_blocklist = {
-      url = "https://download.dnscrypt.info/blacklists/domains/mybase.txt";
-      flake = false;
-    };
     hjem = {
       url = "github:feel-co/hjem";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -53,6 +49,10 @@
     mynixosfork.url = "github:MuntasirSZN/nixpkgs/new-appmanager";
 
     cast-helper.url = "github:Conava/cast-helper";
+    systemd-nix = {
+      url = "github:lucperkins/systemd.nix";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   nixConfig = {

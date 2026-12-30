@@ -1,7 +1,7 @@
 # All system services.
 {
   pkgs,
-  inputs,
+  config,
   ...
 }:
 
@@ -10,7 +10,7 @@
     kmscon = {
       enable = true;
       config = {
-        font-name = "FiraCode Nerd Font Mono";
+        font-name = "JetBrainsMono Nerd Font Mono";
         palette = "custom";
         palette-black = "69,71,90";
         palette-red = "243,139,168";
@@ -169,15 +169,7 @@
         server_names = [
           "cloudflare-security"
         ];
-        blocked_names.blocked_names_file = pkgs.writeText "blocklist.txt" "${builtins.readFile inputs.mybase_blocklist}";
-        allowed_names.allowed_names_file = pkgs.writeText "allowed-names.txt" ''
-          ip-api.com
-          t.co
-          *.vntsm.com
-          *.pxtrkapp.com
-          *.hsforms.net
-        '';
-
+        blocked_names.blocked_names_file = "/var/lib/dnscrypt-proxy/blocklist.txt";
         listen_addresses = [
           "127.0.0.1:53"
           "[::1]:53"
@@ -223,4 +215,29 @@
       configHome = "/home/muntasir";
     };
   };
+
+  system.activationScripts.dnscryptBlocklist = ''
+    mkdir -p -m 0755 /var/lib/dnscrypt-proxy
+    touch /var/lib/dnscrypt-proxy/blocklist.txt
+    tmp=$(mktemp)
+    fetched=
+    for doh in https://1.1.1.2/dns-query https://1.0.0.2/dns-query; do
+      if ${pkgs.curl}/bin/curl -fsSL --connect-timeout 5 --max-time 60 \
+        --doh-url "$doh" https://big.oisd.nl/domainswild -o "$tmp"; then
+        fetched=1
+        break
+      fi
+    done
+    if [ -z "$fetched" ] && ${pkgs.curl}/bin/curl -fsSL --connect-timeout 5 --max-time 60 \
+      https://big.oisd.nl/domainswild -o "$tmp"; then
+      fetched=1
+    fi
+    if [ -n "$fetched" ] && ! cmp -s "$tmp" /var/lib/dnscrypt-proxy/blocklist.txt; then
+      install -m 0644 "$tmp" /var/lib/dnscrypt-proxy/blocklist.txt
+      if [ -d /run/systemd/system ]; then
+        ${config.systemd.package}/bin/systemctl try-restart --no-block dnscrypt-proxy.service || true
+      fi
+    fi
+    rm -f "$tmp"
+  '';
 }
