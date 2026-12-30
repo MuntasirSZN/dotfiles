@@ -319,10 +319,6 @@
         {
           "id": "weather",
           "enabled": true
-        },
-        {
-          "id": "island",
-          "enabled": false
         }
       ],
       "rightWidgets": [

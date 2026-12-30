@@ -21,7 +21,8 @@
     "lat": "22.364982",
     "lon": "91.776410",
     "use12H": true,
-    "iconOnly": true
+    "iconOnly": true,
+    "notificationUrgency": "normal"
   },
   "extendedNetworkToggle": {
     "enabled": true
