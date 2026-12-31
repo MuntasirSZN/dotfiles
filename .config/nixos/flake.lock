@@ -28,11 +28,11 @@
         "std": "std"
       },
       "locked": {
-        "lastModified": 1798629323,
-        "narHash": "sha256-QM7K77S+UsrqV998BSgXjm0HL9Vt25Yqwf1NIq8IojM=",
+        "lastModified": 1798664155,
+        "narHash": "sha256-vC0S7dfIzNQ6C2dIv2Z7wKtTlVsKZJEUn1V4rzehGHQ=",
         "owner": "Daaboulex",
         "repo": "cachyos-settings-nix",
-        "rev": "2a1efc7401f1f433ec6e30f17fbb35bc15e6b9f0",
+        "rev": "e8396c1a55865fbd4b1350535824335d9affaeeb",
         "type": "github"
       },
       "original": {
@@ -46,11 +46,11 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1798541665,
-        "narHash": "sha256-PSCB11cmcjnR2LNi/5mTRFKbBk0MB89m4y5ul6PplG4=",
+        "lastModified": 1798664799,
+        "narHash": "sha256-MNsAwJ4qZ0sMLvuk6l+xPcE5UeU9RUC+reJSDE3Jr5Q=",
         "owner": "Conava",
         "repo": "cast-helper",
-        "rev": "f1a50cd17fe4d1ded999f34a2d89da337f009c2c",
+        "rev": "b2a55bd85af5f416bef7e00ef33d1ba44f37fbdc",
         "type": "github"
       },
       "original": {
@@ -247,11 +247,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798581216,
-        "narHash": "sha256-185V9XkUsBkIVpNO/pWF8sZcXdtsko5lJCEwOBiPu2E=",
+        "lastModified": 1798681745,
+        "narHash": "sha256-d65suGvH/3uH2nP3FkYe3fv7nE9YkrVuZfgRdUyMBGQ=",
         "owner": "feel-co",
         "repo": "hjem",
-        "rev": "c498394da46e48fd817dfeefe513ad60fadaab23",
+        "rev": "04b767d09f57e95ecda5f7d789286d321f0f353c",
         "type": "github"
       },
       "original": {
@@ -471,11 +471,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798649310,
-        "narHash": "sha256-Aj1LkzDvLj+za2TTY7C/f2E5DEidkqo+8gSVulf7sZk=",
+        "lastModified": 1798687769,
+        "narHash": "sha256-q+12vf79UBzbpqg3YZEUgf1lzZhsPQUsekysPyZ2+xg=",
         "owner": "nix-community",
         "repo": "NUR",
-        "rev": "afa003f4601fccb61f3d022e6ad10ecf129bd882",
+        "rev": "386b3b5063af3f232b9b587e04e92d14ffed2c20",
         "type": "github"
       },
       "original": {
@@ -581,11 +581,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798620147,
-        "narHash": "sha256-06mHNbBR1FY2IB68E6l/0FMAUOnr2Pdi9hJrz4ZcqS8=",
+        "lastModified": 1798631575,
+        "narHash": "sha256-EeBVUe0OkD699xCFUQkFBJCOvJatVO7bmY5BV5sukGI=",
         "owner": "Daaboulex",
         "repo": "nix-packaging-standard",
-        "rev": "8ed25a7244559832ba37c4402735b4b7e244ffb7",
+        "rev": "ae40d93655cb058a7459210dd2d98337a71a6b95",
         "type": "github"
       },
       "original": {
